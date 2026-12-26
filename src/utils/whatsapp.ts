@@ -32,7 +32,11 @@ export function getWhatsAppOrderLink(product: Product, quantity = 1, size?: stri
   const origin = typeof window !== "undefined" ? window.location.origin : SITE_CONFIG.siteUrl;
   const currentUrl = typeof window !== "undefined" ? window.location.href : SITE_CONFIG.siteUrl;
   
-  const imageUrl = `${origin}${product.image}`;
+  // URL-encode spaces and parentheses so WhatsApp keeps the full photo link clickable
+  const encodedImagePath = encodeURI(product.image)
+    .replace(/\(/g, "%28")
+    .replace(/\)/g, "%29");
+  const imageUrl = `${origin}${encodedImagePath}`;
   const qtySuffix = quantity > 1 ? ` (Qty: ${quantity})` : "";
   
   let message = "";
