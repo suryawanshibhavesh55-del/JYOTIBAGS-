@@ -71,7 +71,7 @@ export default function Contact() {
                   <MapPin size={18} className="text-[#C5A880] mt-0.5 shrink-0" />
                   <div>
                     <h3 className="font-semibold uppercase tracking-wider text-[10px] text-gray-400 mb-1">Our Workshop Address</h3>
-                    <p className="font-light leading-relaxed">Ground Floor, Ambience Mall, G-7 & G-8, Ambience Island, DLF Phase 3, Sector 24, Gurugram, Haryana 122010</p>
+                    <p className="font-light leading-relaxed">100/9, No, Jyoti bags Collection ®, 16, Tannery Rd, near Bilal Masjid, opp. Indian oil petrol pump, Pillanna Garden, Venkateshpuram, Kadugondanahalli, Bengaluru, Karnataka 560045</p>
                   </div>
                 </div>
 

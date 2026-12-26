@@ -127,10 +127,10 @@ Please share the available designs!`;
     "priceRange": "₹",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Ground Floor, Ambience Mall, G-7 & G-8, Ambience Island, DLF Phase 3, Sector 24",
-      "addressLocality": "Gurugram",
-      "addressRegion": "Haryana",
-      "postalCode": "122010",
+      "streetAddress": "100/9, No, Jyoti bags Collection ®, 16, Tannery Rd, near Bilal Masjid, opp. Indian oil petrol pump, Pillanna Garden, Venkateshpuram, Kadugondanahalli",
+      "addressLocality": "Bengaluru",
+      "addressRegion": "Karnataka",
+      "postalCode": "560045",
       "addressCountry": "IN"
     },
     "sameAs": [

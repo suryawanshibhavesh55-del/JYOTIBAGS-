@@ -124,7 +124,7 @@ export default function Footer() {
             </h3>
             <div className="flex items-start space-x-2.5">
               <MapPin size={14} className="text-[#C5A880] mt-0.5 shrink-0" />
-              <span>Ground Floor, Ambience Mall, G-7 & G-8, Ambience Island, DLF Phase 3, Sector 24, Gurugram, Haryana 122010</span>
+              <span>100/9, No, Jyoti bags Collection ®, 16, Tannery Rd, near Bilal Masjid, opp. Indian oil petrol pump, Pillanna Garden, Venkateshpuram, Kadugondanahalli, Bengaluru, Karnataka 560045</span>
             </div>
             <div className="flex items-center space-x-2.5">
               <Phone size={14} className="text-[#C5A880] shrink-0" />
